@@ -1,0 +1,5 @@
+<!-- app/views/shared/_flash.html.erb -->
+<% flash.each do |type, message| %>
+  <% bs = { notice: "success", alert: "danger" }[type.to_sym] || "info" %>
+  <div class="alert alert-<%= bs %>"><%= message %></div>
+<% end %>

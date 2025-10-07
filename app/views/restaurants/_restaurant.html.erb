@@ -1,0 +1,6 @@
+<!-- app/views/restaurants/_restaurant.html.erb -->
+<tr>
+  <td><%= restaurant.name %></td>
+  <td><span class="badge bg-secondary"><%= restaurant.category.titleize %></span></td>
+  <td><%= link_to "Details", restaurant_path(restaurant), class: "btn btn-sm btn-outline-primary" %></td>
+</tr>

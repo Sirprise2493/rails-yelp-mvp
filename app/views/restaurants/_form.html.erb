@@ -1,0 +1,10 @@
+<!-- app/views/restaurants/_form.html.erb -->
+<%= simple_form_for(@restaurant) do |f| %>
+  <%= f.input :name %>
+  <%= f.input :address, as: :text %>
+  <%= f.input :phone_number %>
+  <%= f.input :category,
+      collection: Restaurant::CATEGORIES.map { |c| [c.titleize, c] },
+      include_blank: "Bitte wählen" %>
+  <%= f.button :submit, class: "btn btn-primary" %>
+<% end %>
